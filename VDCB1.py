@@ -1,10 +1,8 @@
 # (1) Phân tích lỗi
 # Dò luồng thực thi của chương trình (trace code) với test case heart_rate = 135.
-# luồng thực thi 
-# B1: Dùng if kiểm tra điều kiện heart_rate > 120 thì ở mức độ red
-# B2: Dùng elif kiểm tra điều kiện heart_rate > 100 thì mức độ yellow
-# B3: Dùng elif kiểm tra điều kiện heart_rate > 60 thì ở mức blue
-# B4: Dùng else cho các heart_rate còn lại thì ở mức độ green
+# luồng thực thi với test case heart_rate = 135 là
+# Khi chạy chương trình đã cho với heart_rate = 135 thì ở điều kiện if heart_rate > 100 thì thỏa mãn vì thế python sẽ thực hiện câu lệnh
+# print ở mức vàng nghĩa là sai logic.
 
 # Giải thích khái niệm “luồng thực thi từ trên xuống dưới” của cấu trúc if-elif-else.
 # Khái niệm luồng thực thi từ trên xuống là: Python sẽ chạy chương trình từ trên xuống dưới lúc đó sẽ đọc từ if trước nếu if không thỏa mãn điều 
